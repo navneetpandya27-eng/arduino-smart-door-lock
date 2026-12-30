@@ -1,16 +1,16 @@
 # Arduino Smart Door Lock
-Keypad PIN opens an electronic lock for 5 seconds. 3 wrong tries block it for 30 seconds.
+Enter a PIN on the keypad; the servo unlocks for 5 seconds and the LCD shows the status.
+
+## Demo
+![Project demo](1000877241.jpg)
 
 ## Parts
-Arduino Uno, 4x4 keypad, relay module, 12V solenoid lock, 12V supply, 1N4007 diode, buzzer
+Arduino Uno, 4x4 keypad, 16x2 I2C LCD, servo motor, USB power bank
 
 ## Wiring
 - Keypad rows: D9-D6, columns: D5-D2
-- Relay IN: D10, Buzzer: D11
-- Lock on 12V through relay COM/NO, diode across the lock (stripe to +)
+- Servo signal: D10
+- LCD: SDA to A4, SCL to A5
 
 ## Setup
-1. Install the "Keypad" library.
-2. Copy `secrets.example.h` to `secrets.h` and set your PIN.
-3. Upload, then type the PIN and press `#`. Press `*` to clear.
-![Project demo](1000877241.jpg)
+Install the "Keypad" and "LiquidCrystal I2C" libraries, copy `secrets.example.h` to `secrets.h`, set your PIN and upload.
