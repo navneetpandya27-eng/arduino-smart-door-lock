@@ -13,3 +13,4 @@ Arduino Uno, 4x4 keypad, relay module, 12V solenoid lock, 12V supply, 1N4007 dio
 1. Install the "Keypad" library.
 2. Copy `secrets.example.h` to `secrets.h` and set your PIN.
 3. Upload, then type the PIN and press `#`. Press `*` to clear.
+![Project demo](1000877241.jpg)
